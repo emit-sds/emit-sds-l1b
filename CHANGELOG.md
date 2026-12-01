@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+#### [v2.0.1](https://github.com/emit-sds/emit-sds-l1b/compare/v2.0.0...v2.0.1)
+
+> 1 Dec 2026
+
+* new OSF interpolation model by @davidraythompson in https://github.com/emit-sds/emit-sds-l1b/pull/50
+
 #### [v2.0.0](https://github.com/emit-sds/emit-sds-l1b/compare/v1.4.9...v2.0.0)
 
 > 3 Sep 2026
